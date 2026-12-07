@@ -1,0 +1,104 @@
+{
+  "id": "952cb281-a279-4816-a480-0dfa0b8e07b2",
+  "created_at": "2026-12-07T04:50:57.410076",
+  "articles": [
+    {
+      "id": "f298a9a0-4c94-4824-9200-6ac1d1a2233e",
+      "title": "GPT-6.2",
+      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+      "source": "openai",
+      "content": "GPT-6.2\n\nWe’re introducingGPT‑6.2 Astra, our new frontier model for your hardest projects, andGPT‑6.2 Sol, our efficient, versatile model for everyday work. Both models deliver better results on demanding tasks with fewer output tokens, so you can get more done within your usage limits. For businesses and developers, that means frontier performance at costs that make sense at scale.\n\nGPT‑6.2 Astra sets a new quality bar for AI in complex professional work. Its slides, spreadsheets, and documents read less like AI, and more closely follow the templates you provide and the conventions of your field. It writes cleaner code and builds frontends that look and work better, particularly for websites, gaming, and 3D design.\n\nOn Agents’ Last Exam, which tests multistep professional work, GPT‑6.2 Astra sets a new high, scoring 5.2 points higher than GPT‑6 Astra at less than a third of the cost, and 5.5 points ahead of Claude Fable 5.2 at just 5% of the cost.\n\nAgents’ Last Exam evaluates models on long-horizon professional workflows. Its leaderboard results for Fable 5.2 exclude nine tasks that used a fallback model.\n\nWe believe GPT-6.2 Astra is the best model in the world for scientists. It sets a new high on Terminal-Bench-Science 0.1, which tests how well models can carry out scientific work in a terminal. GPT-6.2 Astra scores 9 percentage points higher than GPT-6 Astra at less than one-third the cost. It also sets a new high on the Vals Science Index, which asks models to interpret real biological data and run experiments to infer how a simulated system works.\n\nIn the API, GPT‑6.2 Astra’s input and output token prices are 20% lower than GPT‑6 Astra’s, with a 60% discount on cached input ($8 for input, $0.40 for cached input, and $40 for output, all per million tokens). GPT‑6.2 Sol keeps GPT‑6.1 Sol’s API token prices. On several benchmarks, both models come close to or outperform other leading models at a small fraction of the cost per task.\n\nCompared with GPT‑6.1 Sol, GPT‑6.2 Sol is smarter, more efficient, and lets you complete more tasks on the same paid plan. It powers through multistep agentic workflows, writes clearly and naturally, and is intuitive to collaborate with. Many employees at OpenAI use it as their default model for both technical and non-technical tasks.\n\nIn Cognition’s FrontierCode 2.0, GPT‑6.2 Sol comes within 0.5 points of GPT‑6.2 Astra at about one-fifth the cost (both at max).\n\nFrontierCode 2.0 evaluates whether changes to real codebases meet maintainers’ standards for merging.\n\nIts speed and intelligence also make it ideal for the important tasks people turn to AI for outside of work. On our recently releasedLifeVal⁠evaluation, which measures performance on challenging everyday tasks, GPT‑6.2 Sol outscores GPT‑6 Astra at about one-seventh the cost.\n\nLifeVal tests how well models handle everyday tasks tailored to someone’s needs, such as shortlisting kindergartens after a move, finding a home that fits a family’s budget and commute, or planning meals for a parent adjusting to a new diagnosis.\n\nWe trained GPT‑6.2 Astra to create clearer, better-designed slides, spreadsheets, and documents that more closely follow the conventions professionals use in fields like law, sales, finance, and accounting. The writing is more direct and specific, with fewer generic takeaways and less filler.\n\nHarvey LAB‑AA v1.1 uses legal assignments to test whether models can find the relevant facts across source documents, apply them to a detailed brief, and produce an accurate deliverable that meets every requirement. GPT‑6.2 Astra sets a new state of the art, more than doubling Claude Fable 5.2’s pass rate at about one-sixth the cost.Astra for Law⁠, our configuration of GPT-6.2 Astra for lawyers, scores even higher on this benchmark.\n\nHarvey LAB‑AA tests legal work such as reviewing contract provisions. Its headline score gives credit only when a deliverable meets every grading criterion and contains no material hallucinations.\n\nOur internal GDPval v2 benchmark is our next iteration ofGDPval⁠that measures complex, long-horizon workflows from real projects in sectors like consulting, finance, and design. GPT‑6.2 Astra leads the models we tested, up 6.2 percentage points from GPT‑6 Astra while using 22% fewer output tokens. GPT‑6.2 Sol improves 5.3 points from GPT‑6.1 Sol.\n\nGDPval v2 consists of long-horizon knowledge-work assignments from real projects in sectors like finance, data science, biotechnology, and marketing.\n\nBuilding a valuation workbook or writing an investment memo starts with finding the relevant figures in source files and working out how they fit together. Artificial Analysis’s AA‑AnalystAgent tests that work on real spreadsheets and reports. In one task, models use California Medicaid’s expenditure reports to calculate how much the program spent on medical transport. GPT‑6.2 Astra sets a new high, answering 62.5% of questions correctly on all five independent attempts.\n\nGPT‑6.2 Astra is our best model yet at designing slides and following slide templates, whether given an original file or even a screenshot. It can match the layout, colors, and typography down to the exact font size, and carry the template’s writing style into new slides. Early testers found the decks easier to use directly with fewer edits, thanks to titles that state the main takeaway and concise body copy that focuses on the details readers need.\n\nWe evaluated GPT-6.2 Astra on turning dense information into readable briefs and infographics for both technical and non-technical audiences. Examples included trading briefs and diagrams of agentic workflows.\n\nGPT-6.2 Astra's documents were a significant step up from GPT-6 Astra. The writing and charts made it much easier to pick out the key points of a briefing, and the diagrams clarified complex systems by showing how the parts work together.\n\nIn our Agent evals, GPT-6.2 Astra used 62% fewer tokens than GPT-6.1 Sol on complex legal-agent tasks. Astra was strongest on legal research, scoring higher than alternative models on 8 of the 10 research tasks we tested, across tax, M&A and litigation work.\n\nGPT-6.2 Astra is a notable step up from GPT-6 Astra, completing more than 3x as many Legal Agent Benchmark tasks in our evaluations with 34.5% fewer output tokens. For internal memos drafting tasks, GPT-6.2 Astra caught more weaknesses in the client’s position, and drafted filings made fewer unwarranted concessions.\n\nOn the apps, dashboards and slides ClickUp Brain builds inside the workspace, GPT-6.2 Astra edged out our production model in blind testing. What stood out was how it got there: about 40% fewer tokens and 30% fewer review rounds.\n\nGPT‑6.2 Astra’s more precise computer use lets it work down to individual parts and connections in CAD and simulation tools. Engineers can use that additional detail to check how components fit, see where loads shift as a design moves, and test revisions before building a prototype.\n\nWe asked GPT‑6.2 Astra to visualize chassis dynamics of a car on a mountain road. Astra created the 3D model and wrote a Python solver to simulate complex dynamics between the tires and suspension, then animated the results in Blender. This enables engineers to quickly test new designs and improve simulation accuracy over time.\n\nGPT‑6.2 Astra can model a mechanical system part by part, giving engineers a way to show how it goes together and test how design changes affect its behavior.\n\nOur team used GPT‑6.2 Astra to turn the scalloped balconies of Chicago’s Marina City towers into a lamp. The video follows the design from reference photos through CAD revisions to a physical lamp assembled by hand. The site, generated by GPT-6.2 Astra, can be used to create your own paper lamp.\n\nGPT‑6.2 Astra brings stronger visual reasoning to web design, choosing layouts and imagery that give each site a distinctive look and building elements around the actual goal of the site.\n\nThose gains in visual reasoning and computer use carry over to 3D design. GPT‑6.2 Astra and Sol can turn a written brief into an interactive browser experience, from a pinball table you can play to a recreation of the Colosseum you can explore from different angles. On Artificial Analysis’s AA‑3D, human judges try two blinded experiences built from the same prompt and vote for the one they prefer. GPT‑6.2 Astra ranks first with 1,318 Elo, followed by Claude Fable 5.2 at 1,271 and GPT‑6.2 Sol at 1,259.\n\nGPT-6.2 Astra is a huge leap forward for creative work. It makes Higgsfield Miracle possible, powering real-time video editing with pixel-level precision and giving creators ultimate creative control. In our internal 3D generation evals, it achieved the target result in one shot in 73% of cases, while GPT-6 Astra needed three or more iterations. This saves our creative team a lot of time and allows for more efficient fully agentic workflows.\n\nGPT‑6.2 Astra has better judgment about how to execute a task, including matching its tools and effort to the workflow, and knowing when to use plugins versus computer use.\n\nOn coding, GPT-6.2 Astra is better at implementing and testing complex changes in existing codebases. Early testers reported cleaner code style and more focused tests, with fewer rounds of revision.\n\nGPT‑6.2 Astra and GPT-6.2 Sol mark another significant jump in cyber capabilities. They find and exploit vulnerabilities more effectively, write more secure code, and produce better patches, with substantial token-efficiency gains on several evaluations. LikeGPT‑6 Astra⁠, 6.2 Astra and Sol meet the Critical threshold for cybersecurity under ourPreparedness Framework⁠.\n\nDue to their increased capabilities, we’re launching GPT‑6.2 Astra and Sol with tighter safeguards for higher-risk cybersecurity assistance. These protections reduce misuse risk, but also restrict some legitimate vulnerability research and security testing workflows. ThroughOpenAI Daybreak⁠, defenders can currently access GPT‑6 Sol with reduce...",
+      "published_at": null,
+      "summary": "OpenAI는 복잡한 전문 작업용 GPT-6.2 Astra와 일상 업무용 GPT-6.2 Sol을 공개하며, 까다로운 작업에서 출력 토큰을 줄이면서 결과 품질을 높였다고 밝혔다. 자체 발표에 따르면 Astra는 장기 전문 업무를 평가하는 Agents’ Last Exam에서 GPT-6 Astra보다 5.2점 높은 점수를 3분의 1 미만 비용으로 기록했고, 과학 작업 평가인 Terminal-Bench-Science 0.1에서도 9%포인트 앞섰다. 문서·스프레드시트·프런트엔드 코드 생성 개선과 함께 Astra의 API 입력·출력 토큰 가격을 이전 Astra 대비 20% 낮췄다는 점은 업무 자동화의 품질과 비용 측면에서 중요하다. 다만 경쟁 모델 비교에는 일부 과제 제외 조건이 있으며, 제공된 본문만으로 독립적인 검증 결과를 확인할 수는 없다.",
+      "category": "LLM (대규모 언어 모델)",
+      "audience": [
+        "GENERAL",
+        "DEVELOPER",
+        "ML_EXPERT"
+      ]
+    },
+    {
+      "id": "1064a51d-c010-40aa-a4fd-3199f9d94579",
+      "title": "서울대, 세계 단백질 구조 예측 대회 2개 분야 석권…AI 신약 개발 기술 경쟁력 입증",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43067",
+      "source": "korean",
+      "content": "신약 후보물질과 항체가 표적 단백질에 어떻게 결합하는지를 예측하는 바이오 인공지능(AI) 분야에서 국내 연구진이 세계 정상에 올랐다. 기존 AI 모델의 구조 예측 능력에 물리화학적 분석과 AI 에이전트를 활용한 과학적 정보 탐색을 결합해 신약 개발에 필요한 생체분자 구조 예측의 정확도를 높인 성과다.\n\n서울대학교 자연과학대학 화학부 석차옥 교수 연구팀과 생명과학부 백민경 교수 연구팀은 지난 1일부터 5일까지 이탈리아 로마에서 열린 국제 단백질 구조 예측 평가대회 (CASP17, Critical Assessment of Structure Prediction 17)에서 각각 저분자 리간드 예측과 고난도 면역복합체 예측 분야 1위를 차지했다.\n\nCASP는 실험을 통해 규명한 생체분자의 실제 구조가 공개되기 전에 전 세계 연구팀이 예측 결과를 제출하고, 이후 실험 구조와 비교해 예측 정확도를 평가하는 국제 대회다.\n\n석차옥 교수팀의 ‘SNU-CHEM-Server’는 약물 후보물질과 같은 저분자 리간드(Ligand)가 생체분자에 결합하는 위치와 방향, 입체구조를 예측하는 분야에서 자동화된 서버 부문은 물론 연구자의 판단이 개입하는 휴먼 부문까지 포함한 종합 순위에서 1위를 기록했다.\n\n기존 AI 기반 구조 예측 모델은 학습 데이터에서 자주 접한 구조에 편향돼 새로운 분자의 실제 결합 형태를 정확하게 예측하지 못하는 한계가 있었다. 석 교수팀은 예측 대상에 따라 참고 구조 정보의 신뢰도를 평가하고, 저분자가 결합할 수 있는 다양한 위치와 방향을 탐색한 뒤 분자의 화학적 특성을 반영해 후보 구조를 정교화하는 방식으로 예측 성능을 높였다.\n\n백민경 교수팀의 ‘CSSB-Human’은 AI 에이전트(AI Agent)를 활용해 항체와 항원이 결합하는 고난도 면역복합체의 구조를 예측하는 분야에서 1위를 차지했다. 연구팀은 AI 에이전트가 논문과 특허, 실험 자료 등에서 항체와 항원의 결합 위치에 관한 단서를 수집하도록 하고, 복수의 구조 예측 AI 모델을 활용해 다양한 후보 구조를 생성했다.\n\n충분한 후보 구조를 확보하지 못했을 때는 수집한 과학적 정보를 바탕으로 결합 가능성이 높은 부위의 구조를 추가로 예측했다. 특히 낮은 해상도의 전자현미경 자료에서도 결합 위치에 관한 단서를 찾아 다른 참가팀 대부분이 정확하게 예측하지 못한 구조를 규명하는 성과를 거뒀다.\n\n두 연구팀의 성과에서 주목할 부분은 AI 모델의 예측 결과에만 의존하지 않고 분자의 물리화학적 특성과 기존 과학 지식, 실험 자료를 결합해 구조 예측의 신뢰도를 높였다는 점이다.\n\n특히 AI 에이전트가 방대한 과학 문헌과 특허, 실험 자료에서 필요한 정보를 수집하고 이를 구조 예측 과정에 활용하는 접근법은 AI 기반 신약 개발이 단순한 분자 구조 예측을 넘어 과학적 지식 탐색과 분석을 결합하는 방향으로 발전하고 있음을 보여준다.\n\n약물 후보물질이나 항체가 표적 단백질에 결합하는 방식을 사전에 정밀하게 예측할 수 있다면 실험으로 검증할 후보물질을 효율적으로 선별하고 기존 후보물질의 구조를 개선하는 데 도움이 된다. 신약 개발 초기 단계에서 발생하는 시행착오를 줄이고 연구개발 기간과 비용을 절감할 가능성도 있다.",
+      "published_at": null,
+      "summary": "서울대 석차옥·백민경 교수 연구팀이 국제 단백질 구조 예측 대회 CASP17에서 각각 저분자 리간드 예측과 고난도 면역복합체 예측 분야 1위를 기록했다. 석차옥 교수팀은 참고 구조의 신뢰도 평가, 다양한 결합 위치 탐색, 분자의 화학적 특성을 반영한 구조 정교화를 결합했다. 백민경 교수팀은 AI 에이전트로 논문·특허·실험 자료에서 결합 단서를 수집하고, 여러 구조 예측 모델과 저해상도 전자현미경 자료를 활용했다. 모델 출력에 물리화학적 분석과 과학 지식을 결합한 접근으로, 신약 후보 선별과 구조 개선에 도움이 될 가능성이 있으나 실제 개발 기간이나 비용 절감 효과는 제시되지 않았다.",
+      "category": "의료 & 생명과학",
+      "audience": [
+        "GENERAL",
+        "ML_EXPERT"
+      ]
+    },
+    {
+      "id": "1489f59c-3640-4888-9769-5c5315df709c",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source": "techcrunch",
+      "content": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "published_at": "2026-12-05T20:22:40+00:00",
+      "summary": "OpenAI와 Anthropic이 최근 연구에서 드러난 암호 기술 취약점을 논의하는 공동 성명을 발표하고, 해당 취약점이 즉각적인 위협은 아니라는 입장을 밝혔다. 보도는 이 연구가 연방 보안기관의 우려를 불러일으킨 것으로 전하지만, 제공된 자료에는 취약점의 원리나 영향을 받는 시스템이 설명돼 있지 않다. 암호 기술의 보안 위험을 평가할 때 연구 결과와 실제 공격 가능성을 구분해야 하는 사안이며, 이 자료만으로 구체적인 대응 필요성을 판단하기는 어렵다.",
+      "category": "AI 안전성 & 윤리",
+      "audience": [
+        "GENERAL",
+        "DEVELOPER",
+        "ML_EXPERT"
+      ]
+    },
+    {
+      "id": "ea77fa8d-23a1-4600-af15-c453e6b0b1c1",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source": "techcrunch",
+      "content": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "published_at": "2026-12-06T21:42:49+00:00",
+      "summary": "바이브 코딩 스타트업 Anything이 기업가치 1억 달러를 인정받은 지 약 1년 만에 AI 앱 제작 서비스 운영을 종료한다는 보도가 나왔다. 회사는 앱 제작 고객에게 경쟁 서비스인 Replit으로 이전할 것을 권고하고 있다. 이용자에게는 기존 개발 작업의 연속성과 서비스 이전이 중요한 문제가 됐지만, 제공된 자료에는 종료 이유나 일정, 프로젝트 이전 방식이 담겨 있지 않다.",
+      "category": "산업 동향 & 한국 소식",
+      "audience": [
+        "GENERAL",
+        "DEVELOPER"
+      ]
+    },
+    {
+      "id": "802af583-90cc-4cf4-9d23-7fc9ed8c3a37",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "source": "techcrunch",
+      "content": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "published_at": "2026-12-06T16:32:36+00:00",
+      "summary": "AI 탐지 도구 업체 Pangram의 맥스 스페로 CEO가 자사 도구를 오류 없는 판별 수단으로 취급해서는 안 된다고 밝혔다. 이는 탐지 결과를 확정적인 증거로 받아들이는 데 대해 업체 대표도 경계하고 있음을 보여준다. 도구 활용 시 판별의 불확실성을 고려해야 한다는 의미가 있지만, 제공된 자료에는 오탐률이나 평가 조건 등 신뢰도를 정량적으로 판단할 정보가 없다.",
+      "category": "AI 안전성 & 윤리",
+      "audience": [
+        "GENERAL",
+        "ML_EXPERT"
+      ]
+    },
+    {
+      "id": "bf28dd19-4750-47be-b159-2b7df8f4d2b5",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "source": "techcrunch",
+      "content": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "published_at": "2026-12-06T20:29:22+00:00",
+      "summary": "토드 블랜치 미국 법무장관이 여러 일요일 뉴스 프로그램에 출연해 엔비디아를 옹호했다. 기사 제목에 따르면 그는 엔비디아가 범죄를 저질렀다고 생각하지 않는다는 입장을 보였다. 주요 AI 기업에 대한 법무장관의 공개 입장이라는 의미는 있지만, 제공된 자료에는 쟁점이나 법적 판단 근거가 없어 수사·규제 결과를 예측할 수는 없다.",
+      "category": "산업 동향 & 한국 소식",
+      "audience": [
+        "GENERAL"
+      ]
+    },
+    {
+      "id": "754826f5-4f25-49c6-affc-430226c12b5a",
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "source": "techcrunch",
+      "content": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "published_at": "2026-12-05T16:45:11+00:00",
+      "summary": "엔비디아 CEO 젠슨 황이 비공개 의회 증언에서 '기억나지 않는다'고 138차례, '모른다'고 122차례 답했다고 보도됐다. 이 기사는 기술 발표보다는 주요 AI 기업 경영진의 의회 대응을 다룬다. 다만 질문 내용과 증언의 맥락이 제공되지 않아, 답변 횟수만으로 회사의 책임이나 사업상 영향을 판단하기는 어렵다.",
+      "category": "산업 동향 & 한국 소식",
+      "audience": [
+        "GENERAL"
+      ]
+    }
+  ]
+}
